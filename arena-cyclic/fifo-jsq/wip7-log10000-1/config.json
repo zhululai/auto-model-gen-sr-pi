@@ -1,0 +1,13 @@
+{
+    "name": "Arena Cyclic",
+    "version": "FIFO - JSQ",
+    "work_path": "arena-cyclic\\fifo-jsq\\wip7-log10000-1",
+    "data": {
+        "mappings": {
+            "column": {
+                "station_id": "station",
+                "part_id": "part"
+            }
+        }
+    }
+}

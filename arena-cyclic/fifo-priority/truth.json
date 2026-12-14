@@ -1,0 +1,179 @@
+{
+    "directed": true,
+    "multigraph": false,
+    "graph": [
+        [
+            "name",
+            "Arena Cyclic"
+        ],
+        [
+            "version",
+            "FIFO - Priority"
+        ],
+        [
+            "wip_limits",
+            [
+                0
+            ]
+        ],
+        [
+            "time_spent",
+            0.0
+        ]
+    ],
+    "nodes": [
+        {
+            "is_source": true,
+            "is_sink": false,
+            "buffer_capacity": 0,
+            "machine_capacity": 1,
+            "processing_time": {
+                "mean": 60.0,
+                "std": 30.0,
+                "cdf": [
+                    [
+                        0.0,
+                        1.0
+                    ]
+                ]
+            },
+            "queueing_policy": null,
+            "routing_policy": {
+                "type": "PATTERN",
+                "parameters": [
+                    "S2"
+                ]
+            },
+            "id": "S1"
+        },
+        {
+            "is_source": false,
+            "is_sink": false,
+            "buffer_capacity": 5,
+            "machine_capacity": 2,
+            "processing_time": {
+                "mean": 100.0,
+                "std": 50.0,
+                "cdf": [
+                    [
+                        0.0,
+                        1.0
+                    ]
+                ]
+            },
+            "queueing_policy": "FIFO",
+            "routing_policy": {
+                "type": "PRIORITY",
+                "parameters": {
+                    "S3": 1,
+                    "S4": 2
+                }
+            },
+            "id": "S2"
+        },
+        {
+            "is_source": false,
+            "is_sink": false,
+            "buffer_capacity": 6,
+            "machine_capacity": 1,
+            "processing_time": {
+                "mean": 150.0,
+                "std": 75.0,
+                "cdf": [
+                    [
+                        0.0,
+                        1.0
+                    ]
+                ]
+            },
+            "queueing_policy": "FIFO",
+            "routing_policy": {
+                "type": "PATTERN",
+                "parameters": [
+                    "S2"
+                ]
+            },
+            "id": "S3"
+        },
+        {
+            "is_source": false,
+            "is_sink": true,
+            "buffer_capacity": 3,
+            "machine_capacity": 2,
+            "processing_time": {
+                "mean": 120.0,
+                "std": 60.0,
+                "cdf": [
+                    [
+                        0.0,
+                        1.0
+                    ]
+                ]
+            },
+            "queueing_policy": "FIFO",
+            "routing_policy": null,
+            "id": "S4"
+        }
+    ],
+    "adjacency": [
+        [
+            {
+                "transfer_time": {
+                    "mean": 10.0,
+                    "std": 2.0,
+                    "cdf": [
+                        [
+                            0.0,
+                            1.0
+                        ]
+                    ]
+                },
+                "id": "S2"
+            }
+        ],
+        [
+            {
+                "transfer_time": {
+                    "mean": 10.0,
+                    "std": 2.0,
+                    "cdf": [
+                        [
+                            0.0,
+                            1.0
+                        ]
+                    ]
+                },
+                "id": "S3"
+            },
+            {
+                "transfer_time": {
+                    "mean": 10.0,
+                    "std": 2.0,
+                    "cdf": [
+                        [
+                            0.0,
+                            1.0
+                        ]
+                    ]
+                },
+                "id": "S4"
+            }
+        ],
+        [
+            {
+                "transfer_time": {
+                    "mean": 10.0,
+                    "std": 2.0,
+                    "cdf": [
+                        [
+                            0.0,
+                            1.0
+                        ]
+                    ]
+                },
+                "id": "S2"
+            }
+        ],
+        []
+    ]
+}

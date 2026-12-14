@@ -1,0 +1,41 @@
+{
+    "name": "System",
+    "version": "",
+    "work_path": "",
+    "data": {
+        "path": "log.csv",
+        "mappings": {
+            "column": {
+                "time": "time",
+                "station": "station",
+                "part": "part",
+                "activity": "activity"
+            },
+            "activity": {
+                "ENTER": "ENTER",
+                "EXIT": "EXIT"
+            }
+        }
+    },
+    "model": {
+        "path": "model.json",
+        "delays": {
+            "seize": 0.0,
+            "release": 0.0
+        },
+        "sampling": {
+            "cutoffs": [
+                0.0,
+                1.0
+            ],
+            "cdf_points": 100
+        },
+        "queueing": {
+            "conformity": 0.75
+        },
+        "routing": {
+            "period": 10,
+            "conformity": 0.75
+        }
+    }
+}

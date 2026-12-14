@@ -1,0 +1,13 @@
+{
+    "name": "Arena Cyclic",
+    "version": "LIFO - Pattern",
+    "work_path": "arena-cyclic\\lifo-pattern\\wip13-log1000-3",
+    "data": {
+        "mappings": {
+            "column": {
+                "station_id": "station",
+                "part_id": "part"
+            }
+        }
+    }
+}

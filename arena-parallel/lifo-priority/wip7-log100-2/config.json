@@ -1,0 +1,13 @@
+{
+    "name": "Arena Parallel",
+    "version": "LIFO - Priority",
+    "work_path": "arena-parallel\\lifo-priority\\wip7-log100-2",
+    "data": {
+        "mappings": {
+            "column": {
+                "station_id": "station",
+                "part_id": "part"
+            }
+        }
+    }
+}

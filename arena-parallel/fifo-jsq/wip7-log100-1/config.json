@@ -1,0 +1,13 @@
+{
+    "name": "Arena Parallel",
+    "version": "FIFO - JSQ",
+    "work_path": "arena-parallel\\fifo-jsq\\wip7-log100-1",
+    "data": {
+        "mappings": {
+            "column": {
+                "station_id": "station",
+                "part_id": "part"
+            }
+        }
+    }
+}

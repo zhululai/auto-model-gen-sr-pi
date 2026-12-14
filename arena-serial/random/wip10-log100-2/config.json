@@ -1,0 +1,13 @@
+{
+    "name": "Arena Serial",
+    "version": "Random",
+    "work_path": "arena-serial\\random\\wip10-log100-2",
+    "data": {
+        "mappings": {
+            "column": {
+                "station_id": "station",
+                "part_id": "part"
+            }
+        }
+    }
+}

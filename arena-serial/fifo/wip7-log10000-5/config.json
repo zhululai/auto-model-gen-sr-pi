@@ -1,0 +1,13 @@
+{
+    "name": "Arena Serial",
+    "version": "FIFO",
+    "work_path": "arena-serial\\fifo\\wip7-log10000-5",
+    "data": {
+        "mappings": {
+            "column": {
+                "station_id": "station",
+                "part_id": "part"
+            }
+        }
+    }
+}

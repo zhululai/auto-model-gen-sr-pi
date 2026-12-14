@@ -1,0 +1,13 @@
+{
+    "name": "Arena Serial",
+    "version": "LIFO",
+    "work_path": "arena-serial\\lifo\\wip13-log10000-4",
+    "data": {
+        "mappings": {
+            "column": {
+                "station_id": "station",
+                "part_id": "part"
+            }
+        }
+    }
+}

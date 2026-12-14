@@ -1,0 +1,13 @@
+{
+    "name": "Arena Parallel",
+    "version": "Random - Priority",
+    "work_path": "arena-parallel\\random-priority\\wip10-log100-1",
+    "data": {
+        "mappings": {
+            "column": {
+                "station_id": "station",
+                "part_id": "part"
+            }
+        }
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "name": "Arena Parallel",
+    "version": "Random - JSQ",
+    "work_path": "arena-parallel\\random-jsq\\wip13-log100-3",
+    "data": {
+        "mappings": {
+            "column": {
+                "station_id": "station",
+                "part_id": "part"
+            }
+        }
+    }
+}

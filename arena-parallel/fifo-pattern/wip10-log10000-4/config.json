@@ -1,0 +1,13 @@
+{
+    "name": "Arena Parallel",
+    "version": "FIFO - Pattern",
+    "work_path": "arena-parallel\\fifo-pattern\\wip10-log10000-4",
+    "data": {
+        "mappings": {
+            "column": {
+                "station_id": "station",
+                "part_id": "part"
+            }
+        }
+    }
+}

@@ -1,0 +1,7 @@
+pandas
+networkx
+pygraphviz
+numpy
+matplotlib
+scipy
+scipy-stubs

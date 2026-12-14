@@ -1,0 +1,13 @@
+{
+    "name": "Arena Parallel",
+    "version": "LIFO - JSQ",
+    "work_path": "arena-parallel\\lifo-jsq\\wip10-log100-5",
+    "data": {
+        "mappings": {
+            "column": {
+                "station_id": "station",
+                "part_id": "part"
+            }
+        }
+    }
+}

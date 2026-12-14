@@ -1,0 +1,31 @@
+{
+    "name": "LEGO Factory",
+    "version": "As-Is",
+    "work_path": "lego-factory",
+    "data": {
+        "path": "log.csv",
+        "mappings": {
+            "column": {
+                "station_id": "station",
+                "part_id": "part"
+            },
+            "activity": {
+                "LOAD": "ENTER",
+                "TRANSFER": "EXIT"
+            }
+        }
+    },
+    "model": {
+        "delays": {
+            "seize": 0.6,
+            "release": 1.2
+        },
+        "sampling": {
+            "cutoffs": [
+                0.0,
+                0.995
+            ],
+            "cdf_points": 50
+        }
+    }
+}

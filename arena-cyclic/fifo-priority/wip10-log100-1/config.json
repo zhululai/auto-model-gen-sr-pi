@@ -1,0 +1,13 @@
+{
+    "name": "Arena Cyclic",
+    "version": "FIFO - Priority",
+    "work_path": "arena-cyclic\\fifo-priority\\wip10-log100-1",
+    "data": {
+        "mappings": {
+            "column": {
+                "station_id": "station",
+                "part_id": "part"
+            }
+        }
+    }
+}

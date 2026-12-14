@@ -1,0 +1,13 @@
+{
+    "name": "Arena Cyclic",
+    "version": "Random - Priority",
+    "work_path": "arena-cyclic\\random-priority\\wip7-log10000-3",
+    "data": {
+        "mappings": {
+            "column": {
+                "station_id": "station",
+                "part_id": "part"
+            }
+        }
+    }
+}

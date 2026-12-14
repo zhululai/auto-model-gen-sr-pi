@@ -1,0 +1,13 @@
+{
+    "name": "Arena Parallel",
+    "version": "LIFO - Pattern",
+    "work_path": "arena-parallel\\lifo-pattern\\wip10-log100-2",
+    "data": {
+        "mappings": {
+            "column": {
+                "station_id": "station",
+                "part_id": "part"
+            }
+        }
+    }
+}
